@@ -1,6 +1,6 @@
 # Configurações do git
 
-**Nestas configurações estão contempladas:**
+##Nestas configurações estão contempladas:##
 -alias que são bem usados
 -configuração do winmerge como mergetool e mergediff
 
