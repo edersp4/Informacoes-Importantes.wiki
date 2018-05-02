@@ -1,3 +1,7 @@
+[Configurações do Git](#configurações-do-git)
+
+[Comandos do Git](#comandos-no-git)
+
 ## Configurações do git ##
 
 ### Nestas configurações estão contempladas: ###
@@ -53,7 +57,7 @@
  	autocrlf = true
 ```
 
-## Comandos no git
+## Comandos no git ##
 
 ### comandos git ### 
 
