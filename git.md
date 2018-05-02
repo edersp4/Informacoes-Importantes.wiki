@@ -4,7 +4,7 @@
 -alias que são bem usados
 -configuração do winmerge como mergetool e mergediff
 
-```json
+```
 [user]
     email = ederson@email.com.br
     name = Ederson
