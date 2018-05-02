@@ -1,3 +1,6 @@
+[Como Usar o like case insensitive no Critéria](#como-usar-o-like-case-insensitive-no-critéria)
+
+
 ### Como usar o criteria
 
 ```java
